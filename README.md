@@ -21,7 +21,7 @@ class AmirKenzo:
     stack     = ["Rust", "TypeScript", "Shell", "Python"]
     focus     = ["telegram bots", "discord bots", "desktop & web apps", "automation"]
     flagship  = "https://kobshare.ir"
-    currently = ["PasarguardBot", "nx-panel-api-rs"]
+    currently = ["PasarguardBot", "Auto-SSL-Domain"]
     fun_fact  = "gamer at heart, developer by choice 🎮"
 
     def say_hi(self) -> str:
